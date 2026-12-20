@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crea_tive Crochet | Handmade with Love</title>
+  <style>
+    :root {
+      --bg: #FDF8F2;
+      --card: #FFFFFF;
+      --cocoa: #4A3528;
+      --muted: #7A5C48;
+      --navy: #1F3A60;
+      --peach: #F2A67E;
+      --butter: #F4D06F;
+      --sage: #7A9A7E;
+      --wa: #25D366;
+      --line: #EBDCCF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+    body { font-family: "Segoe UI", Arial, sans-serif; background: var(--bg); color: var(--cocoa); line-height: 1.6; }
+    header { position: sticky; top: 0; background: #FDF8F2; border-bottom: 1px solid var(--line); padding: 12px 5%; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; z-index: 50; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); font-weight: 700; font-size: 1.2rem; }
+    .brand small { display: block; font-size: 0.7rem; color: var(--muted); font-weight: 500; letter-spacing: 1px; }
+    .logo-circle { width: 46px; height: 46px; border-radius: 50%; overflow: hidden; border: 2px solid var(--peach); background: #fff; display: flex; align-items: center; justify-content: center; }
+    .logo-circle img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    nav { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--cocoa); font-size: 0.92rem; font-weight: 500; }
+    .btn { display: inline-block; text-decoration: none; border: none; cursor: pointer; padding: 11px 20px; border-radius: 999px; font-weight: 600; font-size: 0.92rem; }
+    .btn-wa { background: var(--wa); color: #fff; }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-outline { background: #fff; color: var(--cocoa); border: 1px solid var(--cocoa); }
+    .hero { max-width: 860px; margin: 0 auto; padding: 54px 5% 36px; text-align: center; }
+    .hero-logo { width: 138px; height: 138px; margin: 0 auto 18px; border-radius: 50%; overflow: hidden; border: 3px solid var(--line); background: #fff; display: flex; align-items: center; justify-content: center; }
+    .hero-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); color: var(--navy); margin-bottom: 10px; }
+    .hero p { color: var(--muted); max-width: 580px; margin: 0 auto 22px; }
+    .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    section { max-width: 1100px; margin: 0 auto; padding: 40px 5%; }
+    h2 { text-align: center; color: var(--navy); font-size: 2rem; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 8px; }
+    .emoji { font-size: 2.3rem; }
+    .price { font-weight: 700; color: var(--navy); }
+    .card p { font-size: 0.88rem; color: var(--muted); flex: 1; }
+    .order-box { max-width: 680px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+    label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; }
+    input, select, textarea { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; font-family: inherit; }
+    footer { background: var(--navy); color: #fff; text-align: center; padding: 32px 5%; margin-top: 30px; }
+    footer a { color: var(--butter); text-decoration: none; margin: 0 10px; display: inline-block; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#">
+      <span class="logo-circle">
+        <img src="logo.jpg" alt="Crea_tive Crochet" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <span style="display:none; font-size:1.2rem;">🧶</span>
+      </span>
+      <span>Crea_tive Crochet <small>HANDMADE WITH LOVE</small></span>
+    </a>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#order">Order</a>
+      <a class="btn btn-wa" id="navWa" href="#">WhatsApp</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-logo">
+      <img src="logo.jpg" alt="Crea_tive Crochet Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+      <span style="display:none; font-size:3.2rem;">💐🧶</span>
+    </div>
+    <h1>Handmade Crochet, Made to Order</h1>
+    <p>Custom bouquets, keychains, bags, and plushies by <strong>@crea_tivecrochet</strong>. Order directly on WhatsApp, Email, or Instagram.</p>
+    <div class="actions">
+      <a class="btn btn-wa" id="heroWa" href="#">Order on WhatsApp (+91 74174 41183)</a>
+      <a class="btn btn-navy" href="mailto:Zeenat.bano86@gmail.com?subject=Crochet%20Order">Email Order</a>
+      <a class="btn btn-outline" href="https://www.instagram.com/crea_tivecrochet" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </section>
+
+  <section id="products">
+    <h2>Collection</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="emoji">🌷</div>
+        <h3>Tulip Stem</h3>
+        <div class="price">₹249</div>
+        <p>Custom colors available.</p>
+        <a class="btn btn-wa" href="#" onclick="return orderItem('Tulip Stem (₹249)')">Order on WhatsApp</a>
+      </div>
+      <div class="card">
+        <div class="emoji">💐</div>
+        <h3>Mini Bouquet</h3>
+        <div class="price">₹799</div>
+        <p>Gift-wrapped crochet flowers.</p>
+        <a class="btn btn-wa" href="#" onclick="return orderItem('Mini Bouquet (₹799)')">Order on WhatsApp</a>
+      </div>
+      <div class="card">
+        <div class="emoji">🍓</div>
+        <h3>Cute Keychain</h3>
+        <div class="price">₹199</div>
+        <p>Bag charm or gift tag.</p>
+        <a class="btn btn-wa" href="#" onclick="return orderItem('Cute Keychain (₹199)')">Order on WhatsApp</a>
+      </div>
+      <div class="card">
+        <div class="emoji">🧸</div>
+        <h3>Pocket Plushie</h3>
+        <div class="price">₹499</div>
+        <p>Soft handmade amigurumi.</p>
+        <a class="btn btn-wa" href="#" onclick="return orderItem('Pocket Plushie (₹499)')">Order on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2>Custom Order</h2>
+    <div class="order-box">
+      <div class="row">
+        <div><label>Name</label><input id="name" placeholder="Your name"></div>
+        <div><label>Item</label>
+          <select id="item">
+            <option>Flower Bouquet</option>
+            <option>Keychain</option>
+            <option>Bag / Pouch</option>
+            <option>Plushie</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div><label>Colors</label><input id="colors" placeholder="e.g. Peach, Navy, Cream"></div>
+        <div><label>Quantity / Budget</label><input id="qty" placeholder="e.g. 1 / ₹500"></div>
+      </div>
+      <label>Notes</label>
+      <textarea id="notes" rows="3" placeholder="Delivery date or gift message"></textarea>
+      <div class="actions">
+        <button class="btn btn-wa" type="button" onclick="sendWa()">Send on WhatsApp</button>
+        <button class="btn btn-navy" type="button" onclick="sendMail()">Send via Email</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div><strong>Crea_tive Crochet</strong></div>
+    <div>
+      <a id="footWa" href="#">WhatsApp: +91 74174 41183</a>
+      <a href="mailto:Zeenat.bano86@gmail.com">Zeenat.bano86@gmail.com</a>
+      <a href="https://www.instagram.com/crea_tivecrochet" target="_blank" rel="noopener">@crea_tivecrochet</a>
+    </div>
+  </footer>
+
+  <script>
+    const WA_PHONE = "917417441183";
+    const EMAIL = "Zeenat.bano86@gmail.com";
+    const waUrl = (text) => `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(text)}`;
+
+    document.getElementById("navWa").href = waUrl("Hi Crea_tive Crochet! I want to order.");
+    document.getElementById("heroWa").href = waUrl("Hi Crea_tive Crochet! I saw your website and want to order.");
+    document.getElementById("footWa").href = waUrl("Hi Crea_tive Crochet!");
+
+    function orderItem(label) {
+      window.open(waUrl(`Hi Crea_tive Crochet! I want to order ${label}.`), "_blank");
+      return false;
+    }
+
+    function getSummary() {
+      const name = document.getElementById("name").value || "Customer";
+      const item = document.getElementById("item").value;
+      const colors = document.getElementById("colors").value || "Any";
+      const qty = document.getElementById("qty").value || "1";
+      const notes = document.getElementById("notes").value || "None";
+      return `Order - Crea_tive Crochet\nName: ${name}\nItem: ${item}\nColors: ${colors}\nQty/Budget: ${qty}\nNotes: ${notes}`;
+    }
+
+    function sendWa() {
+      window.open(waUrl(getSummary()), "_blank");
+    }
+
+    function sendMail() {
+      window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent("Custom Order - Crea_tive Crochet")}&body=${encodeURIComponent(getSummary())}`;
+    }
+  </script>
+</body>
+</html>
